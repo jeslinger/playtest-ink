@@ -1,0 +1,19 @@
+{
+  "name": "com.eslinger.playtest",
+  "displayName": "Playtest Ink",
+  "version": "0.3.0",
+  "unity": "6000.0",
+  "description": "Annotate screenshots in Play Mode and development builds and save reports locally.",
+  "dependencies": {
+    "com.unity.inputsystem": "1.11.2",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.screencapture": "1.0.0",
+    "com.unity.modules.physics": "1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeslinger/playtest-ink.git"
+  }
+}
